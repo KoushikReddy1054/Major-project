@@ -1,0 +1,48 @@
+[
+  {
+    "anonymous": false,
+    "inputs": [
+      { "indexed": false, "internalType": "string", "name": "evidenceId", "type": "string" },
+      { "indexed": false, "internalType": "string", "name": "domain", "type": "string" },
+      { "indexed": false, "internalType": "string", "name": "evidenceHash", "type": "string" },
+      { "indexed": false, "internalType": "address", "name": "uploader", "type": "address" },
+      { "indexed": false, "internalType": "uint256", "name": "timestamp", "type": "uint256" }
+    ],
+    "name": "EvidenceUploaded",
+    "type": "event"
+  },
+  {
+    "inputs": [
+      { "internalType": "string", "name": "evidenceId", "type": "string" }
+    ],
+    "name": "getEvidenceLogs",
+    "outputs": [
+      {
+        "components": [
+          { "internalType": "string", "name": "domain", "type": "string" },
+          { "internalType": "string", "name": "evidenceHash", "type": "string" },
+          { "internalType": "string", "name": "filePointer", "type": "string" },
+          { "internalType": "address", "name": "uploader", "type": "address" },
+          { "internalType": "uint256", "name": "timestamp", "type": "uint256" }
+        ],
+        "internalType": "struct EvidenceRegistry.EvidenceRecord[]",
+        "name": "",
+        "type": "tuple[]"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      { "internalType": "string", "name": "evidenceId", "type": "string" },
+      { "internalType": "string", "name": "domain", "type": "string" },
+      { "internalType": "string", "name": "evidenceHash", "type": "string" },
+      { "internalType": "string", "name": "filePointer", "type": "string" }
+    ],
+    "name": "uploadEvidence",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+]
